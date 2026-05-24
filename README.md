@@ -22,13 +22,13 @@
   <h1>About Me</h1>
   <p>
     Hello People. I'm Muhammad farhan febrian. you can call me farhan. I from Indonesia, Bekasi West Java.
-    I studied software engineering at Taruna Bangsa Vocational School in Bekasi City.
+    I studied software engineering at universitas negeri jember in East Java.
 
    As a software engineering student, I explored many things like PHP, HTML, CSS, JavaScript, and Linux—basically, anything related to software. I really enjoyed it.
 
    I also possess soft skills such as teamwork and public speaking.
 
-   Besides exploring software, I'm also actively involved in the RPL Production Unit organization as a computer technician.
+   Besides exploring software, I am also actively involved in the Informatics Unit organization as a computer technician..
   </p>
 </div>
 
