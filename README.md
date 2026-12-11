@@ -22,7 +22,7 @@
   <h1>About Me</h1>
   <p>
     Hello People. I'm Muhammad farhan febrian. you can call me farhan. I from Indonesia, Bekasi West Java.
-    I studied software engineering at universitas negeri jember in East Java.
+    I studied software engineering at universitas Bina Sarana Informatika in  West Java.
 
    As a software engineering student, I explored many things like PHP, HTML, CSS, JavaScript, and Linux—basically, anything related to software. I really enjoyed it.
 
